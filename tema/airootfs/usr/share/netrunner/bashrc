@@ -1,0 +1,18 @@
+# ~/.bashrc — NetRunner Linux
+[[ $- != *i* ]] && return
+
+alias ls='ls --color=auto'
+alias ll='ls -lah --color=auto'
+alias grep='grep --color=auto'
+alias jackin='fastfetch'
+
+_c() { printf '\[\e[38;2;%sm\]' "$1"; }
+MAG=$(_c '255;42;109'); CIA=$(_c '0;240;255'); AMA=$(_c '249;240;2'); RST='\[\e[0m\]'
+PS1="${MAG}┌─[${CIA}\u${MAG}@${CIA}\h${MAG}]─[${AMA}\w${MAG}]\n${MAG}└──╼ ${CIA}\$${RST} "
+unset -f _c
+
+# Bienvenida: solo en la primera terminal de la sesión
+if command -v fastfetch >/dev/null && [[ -z $NETRUNNER_SALUDO ]]; then
+    export NETRUNNER_SALUDO=1
+    fastfetch
+fi

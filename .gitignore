@@ -1,0 +1,6 @@
+# Generado al construir
+/perfil/
+/work/
+/salida/
+*.iso
+__pycache__/

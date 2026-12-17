@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Aplica el tema NetRunner al usuario la primera vez que entra a Plasma.
+# Volver a aplicarlo:  netrunner-tema --forzar
+marca="${XDG_CONFIG_HOME:-$HOME/.config}/netrunner-tema-aplicado"
+if [[ $1 != --forzar && -f $marca ]]; then
+    exit 0
+fi
+
+wall=/usr/share/wallpapers/NetRunner/contents/images/3840x2160.png
+for _ in $(seq 1 20); do      # esperar a que plasmashell esté listo
+    plasma-apply-wallpaperimage "$wall" >/dev/null 2>&1 && break
+    sleep 2
+done
+plasma-apply-colorscheme NetRunner
+plasma-apply-desktoptheme breeze-dark
+kwriteconfig6 --file kscreenlockerrc --group Greeter --group Wallpaper --group org.kde.image --group General --key Image "file://$wall"
+kwriteconfig6 --file kdeglobals --group Icons --key Theme breeze-dark
+mkdir -p "$(dirname "$marca")" && touch "$marca"

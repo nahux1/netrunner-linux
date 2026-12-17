@@ -1,0 +1,8 @@
+NAME="NetRunner Linux"
+PRETTY_NAME="NetRunner Linux"
+ID=netrunner
+ID_LIKE=arch
+BUILD_ID=rolling
+ANSI_COLOR="38;2;0;240;255"
+HOME_URL="https://github.com/nahux1/netrunner-linux"
+LOGO=archlinux-logo

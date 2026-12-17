@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=NetRunner: aplicar tema
+Exec=/usr/local/bin/netrunner-tema
+OnlyShowIn=KDE;
+NoDisplay=true
+X-KDE-autostart-phase=2
