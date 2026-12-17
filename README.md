@@ -20,7 +20,7 @@ NetRunner Linux es un perfil de [archiso](https://gitlab.archlinux.org/archlinux
 
 - **KDE Plasma 6** en Wayland, con inicio de sesión automático
 - **Tema cyberpunk propio**: paleta neón (cian `#00f0ff`, magenta `#ff2a6d`, amarillo `#f9f002`) en KDE, Konsole, el menú de arranque y la pantalla de login
-- **Wallpaper generado por código**: sol synthwave, skyline y grilla en perspectiva ([`tema/arte/generar-arte.py`](tema/arte/generar-arte.py))
+- **Wallpaper generado por código**: una calle cyberpunk bajo la lluvia, con carteles de neón, niebla, un vehículo volador y la pasarela iluminada ([`tema/arte/generar-arte.py`](tema/arte/generar-arte.py))
 - **Terminal tuneada**: prompt neón y `fastfetch` con logo propio
 - **Listo para usar**: Firefox, Dolphin, Kate, NetworkManager, PipeWire, drivers Mesa para AMD e Intel
 - **En español**: locale `es_AR` y teclado latinoamericano
@@ -67,7 +67,7 @@ netrunner-linux/
 ├── construir.sh              # corre mkarchiso
 ├── probar-vm.sh              # arranca la ISO en QEMU
 └── tema/
-    ├── arte/generar-arte.py  # wallpaper, fondo de login y splash de arranque (SVG → PNG)
+    ├── arte/generar-arte.py  # escena de la calle → wallpaper, login y splash (SVG → PNG)
     └── airootfs/             # archivos que se copian tal cual al sistema live
         ├── etc/xdg/          # konsolerc, kxkbrc, fastfetch, autostart
         ├── usr/share/        # esquema de colores KDE, perfil de Konsole, wallpaper
